@@ -82,7 +82,7 @@ export function NavSelection({ setSelectionOpen }: NavSelectionProps) {
           </span>
           <SystemColorPreferenceLink
             $themeColor={themeColor}
-            href="https://yeshwanth.online"
+            href="https://yeshwanth.net"
             target="_blank"
           >
             Created by Yeshwanth Krishna

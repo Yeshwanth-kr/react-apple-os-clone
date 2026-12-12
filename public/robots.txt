@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://macos.yeshwanth.net/sitemap.xml

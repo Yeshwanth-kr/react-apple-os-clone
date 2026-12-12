@@ -1,40 +1,88 @@
-# MacOS Big Sur Clone
+# macOS Big Sur Clone (`react-apple-os-clone`)
 
-A macOS desktop clone. I created this project out of fascination for the Mac/Apple desktop UI and wanted to try to replicate it as closely as possible, even with the dynamic dock behavior.
+An interactive, browser-based **macOS Big Sur** desktop environment built with **React**, **TypeScript**, **Vite**, **Zustand**, and **Framer Motion**. Replicates core macOS desktop interactions including a dynamic scaling dock, light/dark theme switching, and customizable system accent colors.
 
-## ⚡ Technologies
+**Live Demo:** [https://macos.yeshwanth.net](https://macos.yeshwanth.net)
 
-- `Vite`
-- `React.js`
-- `TypeScript`
-- `Zustand`
-- `Framer Motion`
+---
 
-## 🚀 Features 
-- **Light and Dark Mode:** Seamlessly switch between light and dark themes for a personalized experience.
-- **Custom Background Colors:** Tailor your desktop with the ability to change the background color to suit your style.
-- **System Color Preferences:** Customize your system's color scheme with options like blue, green, orange, and more.
+## Preview
 
+<img src="https://github.com/mirayatech/macos-big-sur-clone/assets/71933266/94d7f9b9-ef18-4346-b90f-b92fbc12669a" width="100%" alt="macOS Big Sur Clone Desktop Preview" />
 
-## 💭 Process
+---
 
-I began by gathering all the necessary images for the dock and wallpaper. Then, I established constants and implemented Zustand for state management. Next, I worked on the navigation bar and system preference color functionalities. After that, I tackled the dynamic dock, which was a bit challenging to animate. Each dock item scales slightly when selected, creating a realistic effect. I also created a settings modal, allowing users to switch between dark and light modes and change background colors.
+## Features
 
-## 🤔 How can it be improved?
+- **Dynamic Scaling Dock:** Physics-inspired dock hover and selection animations powered by **Framer Motion**.
+- **Light & Dark Mode:** Instant switching between light and dark desktop appearances via the system settings modal.
+- **Custom Wallpapers & Background Colors:** Tailor the desktop workspace with custom background color options.
+- **System Accent Color Preferences:** Customize active UI highlight colors across system controls (blue, green, orange, and more).
+- **Centralized UI State:** Lightweight, predictable desktop and theme state managed with **Zustand**.
 
-Start by adding an introductory loading screen, like the one you see on a Mac with the progress bar and Apple's logo. To make this project even better, think about making features like the calculator and calendar docks actually work. In other words, try to make your project function just like the real macOS desktop.
+---
 
-## 🎥 Demo/Preview
+## Tech Stack
 
-<img src="https://github.com/mirayatech/macos-big-sur-clone/assets/71933266/94d7f9b9-ef18-4346-b90f-b92fbc12669a" width="100%"/>
+- **Core:** React, TypeScript, Vite
+- **State Management:** Zustand
+- **Animation & UI:** Framer Motion
 
+---
 
+## Project Structure
 
-## 🚦 Running the Project
+```text
+├── public/               # Static assets, apple.png icon, sitemap.xml, and robots.txt
+├── src/
+│   ├── components/       # Dock, top menu bar, settings modal, and desktop UI components
+│   ├── constants/        # Dock items, wallpapers, and system accent color configurations
+│   ├── store/            # Zustand state store for theme and desktop preferences
+│   ├── App.tsx           # Root desktop layout
+│   └── main.tsx          # Vite React entry point
+├── index.html            # HTML entry template with SEO metadata and JSON-LD schema
+├── vercel.json           # Vercel SPA client-side rewrite rules
+└── vite.config.ts        # Vite bundler configuration
+```
 
-To run the project in your local environment, follow these steps:
+## Local Development
 
-1. Clone the repository to your local machine.
-2. Navigate to the project directory and run `npm install` or `yarn` to install the required dependencies.
-3. Start the project with `npm run dev` or `yarn dev`.
-4. Open http://localhost:5173 (or the address displayed in your console) in your web browser to view the application.
+### Prerequisites
+- Node.js 18+ and npm
+
+### Setup & Run
+```bash
+# 1. Clone the repository
+git clone [https://github.com/Yeshwanth-kr/react-apple-os-clone.git](https://github.com/Yeshwanth-kr/react-apple-os-clone.git)
+cd react-apple-os-clone
+
+# 2. Install dependencies
+npm install
+
+# 3. Start the development server
+npm run dev
+```
+
+Open http://localhost:5173 in your browser to view the application.
+
+### Available Scripts
+
+| Command | Description |
+| :--- | :--- |
+| `npm run dev` | Starts the Vite local development server |
+| `npm run build` | Builds the optimized production bundle into `dist/` |
+| `npm run preview` | Serves the production build locally for verification |
+
+---
+
+## Deployment
+
+Hosted on **Vercel** at [https://macos.yeshwanth.net](https://macos.yeshwanth.net) with automatic deployments triggered on pushes to `main`.
+
+---
+
+## Author
+
+**V Yeshwanth Krishna**  
+Portfolio: [https://yeshwanth.net](https://yeshwanth.net)  
+GitHub: [@Yeshwanth-kr](https://github.com/Yeshwanth-kr)
