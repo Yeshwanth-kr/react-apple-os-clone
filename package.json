@@ -16,7 +16,7 @@
     "react-dom": "^18.2.0",
     "react-icons": "^4.10.1",
     "styled-components": "^6.0.7",
-    "zustand": "^4.4.1"
+    "zustand": "^5.1.0"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
