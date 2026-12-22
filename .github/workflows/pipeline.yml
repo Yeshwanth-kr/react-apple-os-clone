@@ -36,5 +36,5 @@ jobs:
       - name: Lighthouse CI
         uses: treosh/lighthouse-ci-action@v13
         with:
-          urls: 'https://scratchpad.yeshwanth.net'
+          urls: 'https://macos.yeshwanth.net'
           uploadArtifacts: true
