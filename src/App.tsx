@@ -47,7 +47,14 @@ export default function App() {
 
   return (
     <Container>
-      <Navbar /> <Folder src="/folder.png" tabIndex={0} />
+      <Navbar />{" "}
+      <Folder
+        src="/folder.png"
+        alt="Desktop folder"
+        width={70}
+        height={70}
+        tabIndex={0}
+      />
       {isSettingOpen && <Setting key="setting" />}
       <DockWrapper>
         <Dock />
