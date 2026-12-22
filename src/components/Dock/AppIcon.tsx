@@ -31,14 +31,29 @@ export function AppIcon({ mouseX, item, onSettingsClick }: AppIconProps) {
 
   if (item.type === "link" && item.link) {
     return (
-      <DockLink href={item.link} target="_blank" rel="noopener noreferrer">
-        <DockIcon src={item.icon} ref={ref} style={{ width }} />
+      <DockLink
+        href={item.link}
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label={item.name}
+      >
+        <DockIcon
+          src={item.icon}
+          alt={item.name}
+          width={70}
+          height={70}
+          ref={ref}
+          style={{ width }}
+        />
       </DockLink>
     );
   } else {
     return (
       <DockIcon
         src={item.icon}
+        alt={item.name}
+        width={70}
+        height={70}
         ref={ref}
         style={{ width }}
         onClick={handleClick}
