@@ -1,0 +1,14 @@
+# React Apple OS Clone
+
+> Interactive browser-based macOS desktop clone built with React, TypeScript, and Vite.
+
+## Key Links
+- [Live App](https://macos.yeshwanth.net/)
+- [Source Code](https://github.com/Yeshwanth-kr/react-apple-os-clone)
+- [Author Portfolio](https://yeshwanth.net/)
+- [ARD Manifest](https://macos.yeshwanth.net/.well-known/ard.json)
+
+## Features
+- Interactive desktop dock, menu bar, and settings interface
+- Theme and wallpaper customization
+- Client-side React + TypeScript application bundled with Vite

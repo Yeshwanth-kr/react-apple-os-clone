@@ -1,0 +1,7 @@
+services:
+  react-apple-os-clone:
+    build: .
+    container_name: react-apple-os-clone
+    ports:
+      - "8080:80"
+    restart: unless-stopped

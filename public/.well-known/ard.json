@@ -1,0 +1,15 @@
+{
+  "entries": [
+    {
+      "identifier": "urn:air:macos.yeshwanth.net:llms",
+      "displayName": "React Apple OS Clone Documentation (llms.txt)",
+      "type": "text/markdown",
+      "url": "https://macos.yeshwanth.net/llms.txt",
+      "representativeQueries": [
+        "What is React Apple OS Clone?",
+        "Where is the live macOS clone demo?",
+        "Where is the source code for macos.yeshwanth.net?"
+      ]
+    }
+  ]
+}
