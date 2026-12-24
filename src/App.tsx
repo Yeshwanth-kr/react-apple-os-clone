@@ -1,4 +1,3 @@
-import { useState, useEffect } from "react";
 import { styled } from "styled-components";
 import { Navbar, Dock, Setting } from "./components";
 import { useWallpaper } from "./library/useWallpaperStore";
@@ -8,11 +7,7 @@ export default function App() {
   const { wallpaper } = useWallpaper();
   const { isSettingOpen } = useSettingStore();
 
-  const [background, setBackground] = useState(wallpaper);
-
-  useEffect(() => {
-    setBackground(wallpaper);
-  }, [wallpaper]);
+  const background = wallpaper;
 
   const Container = styled.div`
     height: 100vh;

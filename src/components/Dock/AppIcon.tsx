@@ -43,7 +43,7 @@ export function AppIcon({ mouseX, item, onSettingsClick }: AppIconProps) {
           width={70}
           height={70}
           ref={ref}
-          style={{ width }}
+          style={{ width, height: width }}
         />
       </DockLink>
     );
@@ -55,7 +55,7 @@ export function AppIcon({ mouseX, item, onSettingsClick }: AppIconProps) {
         width={70}
         height={70}
         ref={ref}
-        style={{ width }}
+        style={{ width, height: width }}
         onClick={handleClick}
       />
     );
